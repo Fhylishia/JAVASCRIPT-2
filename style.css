@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f0f0ff;
+  padding: 30px;
+}
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background: #5c176d;
+  color: rgb(197, 131, 131);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
